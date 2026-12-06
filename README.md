@@ -22,3 +22,12 @@ React + Vite starter with React Router and Tailwind CSS.
 npm install
 npm run dev
 ```
+
+## Tests
+
+Run the unit tests with `npm test`. For the keyboard navigation and project dialog browser tests, install Chromium once and run the suite.
+
+```bash
+npx playwright install chromium
+npm run test:e2e
+```

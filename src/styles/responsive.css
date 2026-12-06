@@ -23,14 +23,14 @@ button:not(:disabled):active { transform: translateY(1px); }
 /* Original translucent, rounded navigation. Only the fitting behavior changes. */
 .site-header { top: 16px; padding-inline: 12px; transition: transform 250ms ease; }
 .site-nav { width: min(100%, 420px); max-width: 100%; padding: 8px; overflow: visible; border-radius: 24px; animation: nav-enter 520ms var(--motion-ease) 120ms both; transition: border-radius 250ms var(--motion-ease); }
-.nav-toggle { display: flex; width: 44px; height: 44px; margin-left: auto; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border: 0; border-radius: 999px; background: transparent; color: #ffa113; cursor: pointer; }
+.nav-toggle { display: flex; width: 44px; height: 44px; margin-left: auto; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border: 0; border-radius: 999px; background: transparent; color: #8a4b13; cursor: pointer; }
 .nav-toggle span { display: block; width: 21px; height: 2px; border-radius: 999px; background: currentColor; transition: transform 250ms var(--motion-ease), opacity 180ms ease; }
 .site-nav[data-open="true"] .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .site-nav[data-open="true"] .nav-toggle span:nth-child(2) { opacity: 0; }
 .site-nav[data-open="true"] .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 .nav-links { max-height: 0; gap: 4px; width: 100%; flex-direction: column; align-items: stretch; overflow: hidden; opacity: 0; transition: max-height 350ms var(--motion-ease), opacity 220ms ease, padding-top 350ms var(--motion-ease); }
 .site-nav[data-open="true"] .nav-links { max-height: 420px; padding-top: 6px; opacity: 1; }
-.nav-link { display: flex; align-items: center; flex-shrink: 0; min-height: 44px; padding: 8px 12px; font-size: 16px; white-space: nowrap; color: #ffa113; border-radius: 999px; }
+.nav-link { display: flex; align-items: center; flex-shrink: 0; min-height: 44px; padding: 8px 12px; font-size: 16px; white-space: nowrap; color: #8a4b13; border-radius: 999px; }
 .nav-link:focus-visible { outline-offset: -3px; }
 .nav-link:hover { transform: translateY(-1px); }
 @keyframes nav-enter { from { opacity: 0; translate: 0 -8px; } to { opacity: 1; translate: 0 0; } }
@@ -40,7 +40,7 @@ button:not(:disabled):active { transform: translateY(1px); }
  .site-nav { width: max-content; border-radius: 9999px; padding: 12px clamp(24px, 4.45vw, 64px); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #ffa113 transparent; }
  .nav-toggle { display: none; }
  .nav-links { max-height: none; gap: clamp(8px, 1.67vw, 24px); width: max-content; flex-direction: row; align-items: center; overflow: visible; opacity: 1; }
- .nav-link { font-size: 20px; padding: 8px 16px; color: #ffa113; }
+ .nav-link { font-size: 20px; padding: 8px 16px; }
 }
 
 /* Same letter positions, size ratios and rotations as the 820 × 300 source.
@@ -183,7 +183,7 @@ button:not(:disabled):active { transform: translateY(1px); }
 @media (min-width: 700px) and (max-width: 1023px) { .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tools-grid > :last-child { grid-column: 1 / -1; } }
 @media (min-width: 1024px) { .tools-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-.diagonal-banner { height: clamp(120px, 12vw, 180px); width: 100%; position: relative; overflow: clip; display: flex; align-items: center; margin-block: 8px; }
+.diagonal-banner { height: clamp(120px, 12vw, 180px); width: 100%; position: relative; z-index: 1; overflow-x: clip; display: flex; align-items: center; margin-block: 8px; }
 .diagonal-band { width: 120%; margin-left: -10%; flex-shrink: 0; transform: rotate(-4deg); background: #ffa113; padding-block: 24px; }
 .diagonal-track { display: flex; width: max-content; gap: 80px; color: white; font-size: 18px; font-weight: 600; }
 .diagonal-group { display: flex; gap: 80px; flex-shrink: 0; }

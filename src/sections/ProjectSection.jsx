@@ -59,7 +59,7 @@ export default function ProjectsSection() {
     };
 
     return (
-        <section id="projects" aria-labelledby="projects-heading" className="section-space relative bg-white overflow-hidden">
+        <section id="projects" tabIndex={-1} aria-labelledby="projects-heading" className="section-space relative bg-white overflow-hidden">
             <ProjectBackground />
             <div className="pointer-events-none absolute inset-0 bg-grid opacity-40" />
 

@@ -1,9 +1,17 @@
-// Existing card content, kept separate from modal presentation.
+function projectImages(name) {
+    const preview = `/assets/projects/previews/${name}`;
+    return {
+        image: `/assets/projects/${name}.png`,
+        previewSrcSet: `${preview}-480.webp 480w, ${preview}-960.webp 960w`,
+    };
+}
+
 export const projects = [
     {
         title: "RPLint",
         subtitle: "Fingerprint Attendance System",
-        image: "/assets/projects/rplint.png",
+        ...projectImages("rplint"),
+        contributionSummary: "I linked fingerprint attendance records to the school dashboard and student Android app.",
         id: "rplint",
         stacks: ["Laravel", "React Native", "Visual Basic"],
         overview:
@@ -48,7 +56,7 @@ export const projects = [
     {
         title: "Lapor Dewan RIJAL",
         subtitle: "Public Complaint & Reporting Platform",
-        image: "/assets/projects/lapor-dewan-rijal.png",
+        ...projectImages("lapor-dewan-rijal"),
         id: "lapor-dewan-rijal",
         stacks: ["Laravel", "Tailwind CSS"],
         overview:
@@ -84,7 +92,7 @@ export const projects = [
     {
         title: "Cogito",
         subtitle: "Interactive Debate Platform",
-        image: "/assets/projects/cogito.png",
+        ...projectImages("cogito"),
         id: "cogito",
 
         stacks: ["Kotlin", "Node.js", "Express.js", "PostgreSQL", "Qwen Model"],
@@ -135,7 +143,7 @@ export const projects = [
     {
         title: "Moneasy",
         subtitle: "Personal Finance Management Platform",
-        image: "/assets/projects/moneasy.png",
+        ...projectImages("moneasy"),
         id: "moneasy",
 
         stacks: ["Golang", "Gin", "GORM", "MySQL", "REST API", "JWT"],
@@ -185,7 +193,7 @@ export const projects = [
     {
         title: "Rounded Blue Portfolio",
         subtitle: "Personal Portfolio Website",
-        image: "/assets/projects/portofolio.png",
+        ...projectImages("portofolio"),
         id: "rounded-blue-portfolio",
 
         stacks: ["HTML", "CSS", "JavaScript", "Responsive Design", "EmailJS"],
@@ -233,7 +241,7 @@ export const projects = [
     {
         title: "GoPlants!",
         subtitle: "Pixel Art Farming Game",
-        image: "/assets/projects/go-plants.png",
+        ...projectImages("go-plants"),
         id: "go-plants",
 
         stacks: ["HTML", "CSS", "JavaScript", "Game Development", "Pixel Art", "AI Integration"],
